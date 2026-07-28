@@ -5,8 +5,8 @@ SharpHound ZIP files and uploads them to BloodHound Enterprise (BHE) via the API
 
 > **Disclaimer:** This repository is provided as a boilerplate example of
 > using the BloodHound Enterprise APIs to upload BloodHound collection data.
-> It is not a SpecterOps-supported product. Review and test it for your
-> environment before use. Use it at your own risk.
+> It is not a SpecterOps-supported product. Review and use as a starting point
+> to build something similar for your environment. Use it at your own risk.
 
 For the process that populates the central folder, it may prudent to write each incoming file
 with a temporary extension such as `.partial`, then rename it to `.zip` only
