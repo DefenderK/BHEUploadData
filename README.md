@@ -1,9 +1,14 @@
 # BloodHound Enterprise folder uploader
 
-This PowerShell example scans a central folder for new
+This Vibe Coded PowerShell example scans a central folder for new
 SharpHound ZIP files and uploads them to BloodHound Enterprise (BHE) via the API.
 
-For the process that populates the central folder, write each incoming file
+> **Disclaimer:** This repository is provided as a boilerplate example of
+> using the BloodHound Enterprise APIs to upload BloodHound collection data.
+> It is not a SpecterOps-supported product. Review and test it for your
+> environment before use. Use it at your own risk.
+
+For the process that populates the central folder, it may prudent to write each incoming file
 with a temporary extension such as `.partial`, then rename it to `.zip` only
 after the transfer completes. The uploader also waits for the configured
 minimum age and opens files without permitting writers, but a final rename is
@@ -60,7 +65,7 @@ base URL only; do not append `/api`. `CompletedFolder` must be outside
 `InputFolder`, which prevents completed ZIPs from being scanned again.
 
 While signed in as the same Windows account that will run the task, store the
-API token:
+API token (Note: this is for testing purposes only. We recommend keeping credentials stored somewhere as secure as possible):
 
 ```powershell
 .\New-BHEUploadCredential.ps1 `
