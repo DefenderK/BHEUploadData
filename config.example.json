@@ -1,0 +1,14 @@
+{
+  "BloodHoundUrl": "https://your-tenant.bloodhoundenterprise.io",
+  "InputFolder": "C:\\BloodHound\\UploadQueue",
+  "CompletedFolder": "C:\\BloodHound\\Completed",
+  "CredentialPath": "C:\\ProgramData\\BloodHoundUploader\\bhe-api-token.xml",
+  "StatePath": "C:\\ProgramData\\BloodHoundUploader\\uploaded-files.json",
+  "LogPath": "C:\\ProgramData\\BloodHoundUploader\\uploader.log",
+  "MinFileAgeMinutes": 2,
+  "MaxFilesPerRun": 100,
+  "MaxRetries": 3,
+  "RetryBaseSeconds": 2,
+  "BatchUploadEnabled": false,
+  "Recurse": false
+}
