@@ -1,0 +1,22 @@
+config.json
+*.xml
+*.log
+*.log.previous
+uploaded-files.json
+uploaded-files.json.bak
+uploaded-files.json.lock
+*.tmp
+
+# Collection and runtime data
+*.zip
+*.partial
+Files/
+Completed/
+Logs/
+State/
+Token/
+
+# Generic local environment files
+.env
+.env.*
+!.env.example
